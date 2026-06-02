@@ -1,4 +1,4 @@
-Cart Application – Java Spring Boot Microservices Project :
+Food Cart Application – Java Spring Boot Microservices Project :
 
 
 Developed an advanced Cart Application using Spring Boot Microservices architecture with multiple independent services for scalability and maintainability.
